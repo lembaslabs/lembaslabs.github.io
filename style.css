@@ -93,3 +93,6 @@ html.open:not(.vt) .card:nth-child(1) .pic img{animation-delay:.5s}html.open:not
 }
 .field{position:absolute;top:0;left:0;z-index:-1;pointer-events:none}
 @media print{.field,.sheet{display:none!important}}
+
+/* the fifth project closes the grid at full width */
+@media(min-width:701px){.finale{grid-column:1/-1}.finale .pic{aspect-ratio:2/1;padding:0}.finale .pic img{border-radius:0;box-shadow:none}}
