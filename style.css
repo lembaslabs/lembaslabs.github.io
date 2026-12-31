@@ -83,20 +83,13 @@ h1,h2,.intro p{font-family:Averia,Georgia,serif}
 /* sized so the second line fits on one line at laptop widths */
 @media(min-width:701px){.intro p{font-size:clamp(1.0625rem,2.12vw,1.9rem);line-height:1.4;letter-spacing:-.01em;margin-top:.15em}}
 
-/* opening, first visit to the homepage only: a yellow sheet lifts off and the logo lands in the header.
+/* opening, first visit to the homepage only: a yellow sheet lifts off the page. (An earlier version, commit 056405f, stamped the logo on it.)
    Its resting state is off screen, so the page shows even if the animation never runs. */
 .sheet{display:none}
 @media(prefers-reduced-motion:no-preference){
-.open .sheet{display:block;position:fixed;z-index:5;pointer-events:none;inset:0 -4% auto;height:124%;background:linear-gradient(var(--yellow),var(--yellow)) 0 0/100% 70% no-repeat,url(marker.svg) 0 100%/100% 110% no-repeat;translate:0 -104%;animation:lift .54s .48s cubic-bezier(.65,0,.25,1) backwards}
+.open .sheet{display:block;position:fixed;z-index:5;pointer-events:none;inset:0 -4% auto;height:124%;background:linear-gradient(var(--yellow),var(--yellow)) 0 0/100% 70% no-repeat,url(marker.svg) 0 100%/100% 110% no-repeat;translate:0 -104%;animation:lift 1.2s .12s cubic-bezier(.45,0,.3,1) backwards}
 @keyframes lift{from{translate:0 0}}
-.open .logo{position:relative;z-index:6}
-.open .logo img{transform-origin:0 0;animation:land 1.02s backwards}
-@keyframes land{
-0%{translate:var(--x) var(--y);scale:calc(var(--s)*1.05);opacity:0;animation-timing-function:cubic-bezier(.2,0,0,1)}
-14%{translate:var(--x) var(--y);scale:var(--s);opacity:1}
-36%{translate:var(--x) var(--y);scale:var(--s);opacity:1;animation-timing-function:cubic-bezier(.6,0,.2,1)}
-76%,100%{translate:0 0;scale:1}}
-html.open:not(.vt) .card:nth-child(1) .pic img{animation-delay:.66s}html.open:not(.vt) .card:nth-child(2) .pic img{animation-delay:.76s}.open .hl{animation-delay:.95s}
+html.open:not(.vt) .card:nth-child(1) .pic img{animation-delay:.5s}html.open:not(.vt) .card:nth-child(2) .pic img{animation-delay:.6s}.open .hl{animation-delay:.95s}
 }
 .field{position:absolute;top:0;left:0;z-index:-1;pointer-events:none}
 @media print{.field,.sheet{display:none!important}}
