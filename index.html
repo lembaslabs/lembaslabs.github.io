@@ -12,8 +12,9 @@
 <link rel="icon" href="favicon.svg"><link rel="apple-touch-icon" href="favicon-180.png">
 <link rel="preload" href="averia-serif-libre-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=7"><script>{const vt=(e,u)=>{const t=e.viewTransition;if(!t||!u)return;const p=new URL(u).pathname,q=location.pathname=='/'?`.card[href="${p}"] .pic`:p=='/'?'.open':'',m=q&&document.querySelector(q);if(m){m.style.viewTransitionName='case';t.finished.finally(()=>m.style.viewTransitionName='')}};
-addEventListener('pageswap',e=>vt(e,e.activation?.entry?.url));addEventListener('pagereveal',e=>{if(e.viewTransition)document.documentElement.classList.add('vt');vt(e,window.navigation?.activation?.from?.url)})}</script></head><body>
+<link rel="stylesheet" href="style.css?v=8"><script>{const vt=(e,u)=>{const t=e.viewTransition;if(!t||!u)return;const p=new URL(u).pathname,q=location.pathname=='/'?`.card[href="${p}"] .pic`:p=='/'?'.open':'',m=q&&document.querySelector(q);if(m){m.style.viewTransitionName='case';t.finished.finally(()=>m.style.viewTransitionName='')}};
+addEventListener('pageswap',e=>vt(e,e.activation?.entry?.url));addEventListener('pagereveal',e=>{if(e.viewTransition)document.documentElement.classList.add('vt');vt(e,window.navigation?.activation?.from?.url)})}</script><script>try{const h=document.documentElement;if(!localStorage.opened&&!location.hash&&matchMedia('(prefers-reduced-motion:no-preference)').matches)addEventListener('pagereveal',e=>e.viewTransition&&h.classList.remove('open')),h.classList.add('open'),localStorage.opened=1}catch{}</script></head><body>
+<div class="sheet" aria-hidden="true"></div>
 <a class="skip" href="#work">Skip to work</a>
 <div class="page">
 <header class="top">
@@ -25,6 +26,8 @@ addEventListener('pageswap',e=>vt(e,e.activation?.entry?.url));addEventListener(
     <button type="button" class="copy" aria-label="Copy email address, lrgrant315@gmail.com"><span class="nv"><span class="was"><span class="long">lrgrant315@gmail.com</span><span class="short">Email</span></span><span class="now" aria-hidden="true">Copied</span></span></button>
   </nav>
 </header>
+<script>{const h=document.documentElement,i=document.querySelector('.logo img'),place=()=>{const r=i.getBoundingClientRect(),w=Math.min(innerWidth*.62,760),s=w/r.width;i.style.setProperty('--s',s);i.style.setProperty('--x',(innerWidth-w)/2-r.left+'px');i.style.setProperty('--y',(innerHeight-r.height*s)/2-r.top+'px')};
+if(h.classList.contains('open')){place();i.addEventListener('animationend',()=>setTimeout(()=>h.classList.remove('open'),700),{once:true})}}</script>
 
 <main>
 <section class="intro">
@@ -60,5 +63,5 @@ addEventListener('pageswap',e=>vt(e,e.activation?.entry?.url));addEventListener(
 </footer>
 </div>
 <span class="sr" role="status"></span>
-<script src="site.js?v=3"></script>
+<script src="site.js?v=4"></script>
 </body></html>
