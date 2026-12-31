@@ -2,7 +2,12 @@ matchMedia('(prefers-reduced-motion:reduce)').matches||document.documentElement.
 {
   const b=document.querySelector('.copy'),s=document.querySelector('[role=status]');let t;
   b.addEventListener('click',async()=>{
-    try{await navigator.clipboard.writeText('lrgrant315@gmail.com')}catch{s.textContent='Couldn’t copy. The address is lrgrant315@gmail.com';return}
+    const m='lrgrant315@gmail.com';
+    try{await navigator.clipboard.writeText(m)}catch{
+      const i=document.createElement('textarea');i.value=m;i.readOnly=true;i.style.cssText='position:fixed;top:0;opacity:0';document.body.append(i);i.select();
+      const ok=document.execCommand('copy');i.remove();b.focus({preventScroll:true});
+      if(!ok){s.textContent='Couldn’t copy. The address is '+m;return}
+    }
     b.classList.add('done');s.textContent='Email address copied';clearTimeout(t);t=setTimeout(()=>{b.classList.remove('done');s.textContent=''},1800);
   });
 }
