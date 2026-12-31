@@ -186,3 +186,4 @@ figcaption{font-size:.9375rem;line-height:1.45;max-width:33em}
 .next b,.rl h3{font-family:Averia,Georgia,serif}figcaption b,.fn i,.nx li b{font-weight:600}
 .case p:first-child,.case p:not(:first-child),.cap p,.res p,.rl p{max-width:29em}.nx:not(.ds) li{padding-inline-end:max(0px,100% - 29em)}figcaption{max-width:30em}
 .cap p mark{background-size:100% 64%}.mo .cap p mark.wait{background-size:0 64%}
+.res{column-gap:var(--gap)}
