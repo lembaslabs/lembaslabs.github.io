@@ -34,7 +34,7 @@ h1{font-size:inherit;line-height:inherit}.intro p{color:var(--soft)}
 .bio{max-width:31em;padding-top:12px}.about h2{font-size:1.3125rem;line-height:1.3;letter-spacing:-.008em;margin-bottom:14px}.bio p{text-wrap:pretty}.bio p+p{margin-top:1em}
 .jobs li{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr) 5.4em;gap:18px;padding:13px 0;border-top:1px solid var(--line)}
 .jobs li:last-child{border-bottom:1px solid var(--line)}
-.jobs h3{font-size:inherit}.jobs p{color:var(--soft);text-wrap:balance}.y{text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums}
+.jobs h3{font-size:inherit}.jobs p{color:var(--soft)}.jobs p:not(.y){text-wrap:balance}.y{text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums}
 
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 30px;padding:0 0 36px;color:var(--soft)}
 .links{display:flex;flex-wrap:wrap;gap:4px 30px}
@@ -72,3 +72,11 @@ html:not(.vt) .card:nth-child(2) .pic img,html:not(.vt) .hero .ph:nth-child(2){a
 ::view-transition-image-pair(*){border-radius:12px;overflow:clip}::view-transition-image-pair(root){border-radius:0;overflow:visible}
 }
 @media print{.rv.wait{opacity:1!important;translate:none!important}.mo mark.wait{background-size:100% 84%!important}}
+
+/* reading text in Source Sans 3, headlines and project titles in Averia. Delete this block (and the one in case.css) to go back to Averia everywhere. */
+@font-face{font-family:"Source Sans 3";src:url(source-sans-3.woff2) format("woff2");font-weight:200 900;font-display:swap}
+body{font-family:"Source Sans 3",system-ui,sans-serif}
+h1,h2,.intro p{font-family:Averia,Georgia,serif}
+.nv{background-size:0 68%}a:focus-visible>.nv{background-size:100% 68%}@media(hover:hover){a:hover>.nv{background-size:100% 68%}}
+.bio{max-width:29em}
+@media(max-width:700px){.intro p{font-family:inherit}}
