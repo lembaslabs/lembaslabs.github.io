@@ -10,7 +10,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbfbf9">
 <link rel="icon" href="favicon.svg"><link rel="apple-touch-icon" href="favicon-180.png">
-<link rel="stylesheet" href="style.css?v=2"><link rel="stylesheet" href="case.css"></head><body>
+<link rel="stylesheet" href="style.css?v=3"><link rel="stylesheet" href="case.css?v=3"><script>{const vt=(e,u)=>{const t=e.viewTransition;if(!t||!u)return;const p=new URL(u).pathname,q=location.pathname=='/'?`.card[href="${p}"] .pic`:p=='/'?'.open':'',m=q&&document.querySelector(q);if(m){m.style.viewTransitionName='case';t.finished.finally(()=>m.style.viewTransitionName='')}};
+addEventListener('pageswap',e=>vt(e,e.activation?.entry?.url));addEventListener('pagereveal',e=>{if(e.viewTransition)document.documentElement.classList.add('vt');vt(e,window.navigation?.activation?.from?.url)})}</script></head><body>
 <div class="page">
 <header class="top">
   <a class="logo" href="/" aria-label="Lara Grant, home"><img src="logo-stamp.svg" width="172" height="30" alt=""></a>
@@ -18,12 +19,12 @@
     <a class="wide" href="/#about"><span class="nv">About</span></a>
     <a href="lara-grant-resume.pdf"><span class="nv">Résumé</span></a>
     <a class="wide" href="https://www.linkedin.com/in/lara-grant/"><span class="nv">LinkedIn</span></a>
-    <span class="mail"><a href="mailto:lrgrant315@gmail.com"><span class="nv"><span class="long">lrgrant315@gmail.com</span><span class="short">Email</span></span></a><span class="said" aria-hidden="true"><span>Copied</span></span><button type="button" class="copy" aria-label="Copy email address"><svg viewBox="0 0 20 20" aria-hidden="true"><g class="c"><rect x="7" y="7" width="9.5" height="9.5" rx="2"/><path d="M13 7V5.5a2 2 0 0 0-2-2H5.5a2 2 0 0 0-2 2V11a2 2 0 0 0 2 2H7"/></g><path class="ok" d="m4 10.5 4 4 8-9"/></svg></button></span>
+    <button type="button" class="copy" aria-label="Copy email address, lrgrant315@gmail.com"><span class="nv"><span class="was"><span class="long">lrgrant315@gmail.com</span><span class="short">Email</span></span><span class="now" aria-hidden="true">Copied</span></span></button>
   </nav>
 </header>
 
 <main><header class="case"><h1>Your pet, on your credit card</h1><div><p>I designed how people upload a pet photo, check it and confirm it, and I built the customer front end. I pushed to charge people only once their photo is approved. We expected 18 to 20% of people to buy. In early results, 5.2% did.</p><small>Nibbles, 2026. Design and front end.</small></div></header>
-<div><div class="pn hero"><div class="ph"><img src="up-empty.webp" alt="The empty upload screen, with the standard card grayed out" width="900" height="1940"></div><div class="ph"><img src="up-ready.webp" alt="The upload screen with a photo of a woman kissing her dog placed on the card" width="900" height="1940"></div><div class="ph"><img src="done.webp" alt="The confirmation screen, headed Your photo has been submitted" width="900" height="1940"></div></div>
+<div><div class="pn hero open"><div class="ph"><img src="up-empty.webp" alt="The empty upload screen, with the standard card grayed out" width="900" height="1940"></div><div class="ph"><img src="up-ready.webp" alt="The upload screen with a photo of a woman kissing her dog placed on the card" width="900" height="1940"></div><div class="ph"><img src="done.webp" alt="The confirmation screen, headed Your photo has been submitted" width="900" height="1940"></div></div>
 <section><div class="cap"><h2>Three steps</h2><p>The offer follows the upsell pattern Nibbles already had. I moved the upload to its own page, so that pattern stays the same for everything else we sell.</p></div><div class="r r3 sw" tabindex="0" role="group" aria-label="The three steps"><figure><div class="pn"><div class="ph"><img src="offer.webp" alt="The offer screen, headed Make your card uniquely yours" width="900" height="1940" loading=lazy></div></div><figcaption><b>Offer</b>What you get and what it costs.</figcaption></figure><figure class="land"><div class="pn"><div class="ph"><img src="up-ready.webp" alt="The upload screen with a photo placed on the card" width="900" height="1940" loading=lazy><img src="up-empty.webp" alt="" width="900" height="1940" loading=lazy></div></div><figcaption><b>Upload</b>Add a photo, then move and zoom it.</figcaption></figure><figure><div class="pn"><div class="ph"><img src="review.webp" alt="The review screen, headed Take one last look" width="900" height="1940" loading=lazy></div></div><figcaption><b>Review</b>One last look, then submit it for approval.</figcaption></figure></div></section>
 
 <section><div class="cap"><h2>What you see is what gets printed</h2><p>I wasn’t designing for a screen. I was designing for a print file. So people can move, zoom and turn the card, and that’s it. The chip and logo sit on top, so you can keep them off your pet’s face.</p></div><div class="pn win"><img src="desk-up.webp" alt="The upload screen on desktop" width="2400" height="1988" loading=lazy></div></section>
@@ -43,9 +44,9 @@
 <div><a class="next" href="/claims"><span>Next project</span><b>We file the claim for you</b></a></div>
 <footer>
   <p><a href="/#work">All work</a></p>
-  <p class="links"><a href="mailto:lrgrant315@gmail.com"><span class="nv">lrgrant315@gmail.com</span></a><a href="lara-grant-resume.pdf"><span class="nv">Résumé</span></a><a href="https://www.linkedin.com/in/lara-grant/"><span class="nv">LinkedIn</span></a></p>
+  <p class="links"><button type="button" class="copy" aria-label="Copy email address, lrgrant315@gmail.com"><span class="nv"><span class="was">lrgrant315@gmail.com</span><span class="now" aria-hidden="true">Copied</span></span></button><a href="lara-grant-resume.pdf"><span class="nv">Résumé</span></a><a href="https://www.linkedin.com/in/lara-grant/"><span class="nv">LinkedIn</span></a></p>
 </footer>
 </div>
 <span class="sr" role="status"></span>
-<script src="site.js?v=2"></script>
+<script src="site.js?v=3"></script>
 </body></html>
