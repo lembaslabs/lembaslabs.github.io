@@ -80,4 +80,5 @@ h1,h2,.intro p{font-family:Averia,Georgia,serif}
 .nv{background-size:0 68%}a:focus-visible>.nv{background-size:100% 68%}@media(hover:hover){a:hover>.nv{background-size:100% 68%}}
 .bio{max-width:29em}
 @media(max-width:700px){.intro p{font-family:inherit}}
-@media(min-width:701px){.intro .ln{display:block}}
+/* sized so the second line fits on one line at laptop widths */
+@media(min-width:701px){.intro p{font-size:clamp(1.0625rem,2.12vw,1.9rem);line-height:1.4;letter-spacing:-.01em;margin-top:.15em}}
