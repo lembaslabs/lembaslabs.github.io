@@ -13,7 +13,7 @@
 <link rel="preload" href="averia-serif-libre-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=8"><script>{const vt=(e,u)=>{const t=e.viewTransition;if(!t||!u)return;const p=new URL(u).pathname,q=location.pathname=='/'?`.card[href="${p}"] .pic`:p=='/'?'.open':'',m=q&&document.querySelector(q);if(m){m.style.viewTransitionName='case';t.finished.finally(()=>m.style.viewTransitionName='')}};
-addEventListener('pageswap',e=>vt(e,e.activation?.entry?.url));addEventListener('pagereveal',e=>{if(e.viewTransition)document.documentElement.classList.add('vt');vt(e,window.navigation?.activation?.from?.url)})}</script><script>try{const h=document.documentElement;if(!localStorage.opened&&!location.hash&&matchMedia('(prefers-reduced-motion:no-preference)').matches)addEventListener('pagereveal',e=>e.viewTransition&&h.classList.remove('open')),h.classList.add('open'),localStorage.opened=1}catch{}</script></head><body>
+addEventListener('pageswap',e=>vt(e,e.activation?.entry?.url));addEventListener('pagereveal',e=>{if(e.viewTransition)document.documentElement.classList.add('vt');vt(e,window.navigation?.activation?.from?.url)})}</script><script>try{const h=document.documentElement;if(!localStorage.opened&&!location.hash&&matchMedia('(prefers-reduced-motion:no-preference)').matches)addEventListener('pagereveal',e=>e.viewTransition&&h.classList.remove('open')),h.classList.add('open')}catch{}</script></head><body>
 <div class="sheet" aria-hidden="true"></div>
 <a class="skip" href="#work">Skip to work</a>
 <div class="page">
@@ -27,7 +27,7 @@ addEventListener('pageswap',e=>vt(e,e.activation?.entry?.url));addEventListener(
   </nav>
 </header>
 <script>{const h=document.documentElement,i=document.querySelector('.logo img'),place=()=>{const r=i.getBoundingClientRect(),w=Math.min(innerWidth*.62,760),s=w/r.width;i.style.setProperty('--s',s);i.style.setProperty('--x',(innerWidth-w)/2-r.left+'px');i.style.setProperty('--y',(innerHeight-r.height*s)/2-r.top+'px')};
-if(h.classList.contains('open')){place();i.addEventListener('animationend',()=>setTimeout(()=>h.classList.remove('open'),700),{once:true})}}</script>
+if(h.classList.contains('open')){place();i.addEventListener('animationend',()=>{try{localStorage.opened=1}catch{}setTimeout(()=>h.classList.remove('open'),700)},{once:true})}}</script>
 
 <main>
 <section class="intro">
