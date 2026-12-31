@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Your pet, on your credit card | Lara Grant</title>
+<meta name="description" content="How I designed and built custom card art for the Nibbles credit card, what we expected, and what happened.">
+<link rel="canonical" href="https://larargrant.com/card-art">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Lara Grant">
+<meta property="og:title" content="Your pet, on your credit card"><meta property="og:description" content="How I designed and built custom card art for the Nibbles credit card, what we expected, and what happened.">
+<meta property="og:url" content="https://larargrant.com/card-art"><meta property="og:image" content="https://larargrant.com/share.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lara Grant, senior product designer in fintech and insurance">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbfbf9">
+<link rel="icon" href="favicon.svg"><link rel="apple-touch-icon" href="favicon-180.png">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="case.css"></head><body>
+<div class="page">
+<header class="top">
+  <a class="logo" href="/" aria-label="Lara Grant, home"><img src="logo-stamp.svg" width="172" height="30" alt=""></a>
+  <nav aria-label="Main">
+    <a class="wide" href="/#about">About</a>
+    <a href="lara-grant-resume.pdf">Résumé</a>
+    <a class="wide" href="https://www.linkedin.com/in/lara-grant/">LinkedIn</a>
+    <span class="mail"><a href="mailto:lrgrant315@gmail.com"><span class="long">lrgrant315@gmail.com</span><span class="short">Email</span></a><button type="button" class="copy" aria-label="Copy email address"><svg viewBox="0 0 20 20" aria-hidden="true"><g class="c"><rect x="7" y="7" width="9.5" height="9.5" rx="2"/><path d="M13 7V5.5a2 2 0 0 0-2-2H5.5a2 2 0 0 0-2 2V11a2 2 0 0 0 2 2H7"/></g><path class="ok" d="m4 10.5 4 4 8-9"/></svg></button></span>
+  </nav>
+</header>
+
+<main><header class="case"><h1>Your pet, on your credit card</h1><div><p>I designed how people upload a pet photo, check it and confirm it, and I built the customer front end. I pushed to charge people only once their photo is approved. We expected 18 to 20% of people to buy. In early results, 5.2% did.</p><small>Nibbles, 2026. Design and front end.</small></div></header>
+<div><div class="pn hero"><div class="ph"><img src="up-empty.webp" alt="The empty upload screen, with the standard card grayed out" width="900" height="1940"></div><div class="ph"><img src="up-ready.webp" alt="The upload screen with a photo of a woman kissing her dog placed on the card" width="900" height="1940"></div><div class="ph"><img src="done.webp" alt="The confirmation screen, headed Your photo has been submitted" width="900" height="1940"></div></div>
+<section><div class="cap"><h2>Three steps</h2><p>The offer follows the upsell pattern Nibbles already had. I moved the upload to its own page, so that pattern stays the same for everything else we sell.</p></div><div class="r r3 sw" tabindex="0" role="group" aria-label="The three steps"><figure><div class="pn"><div class="ph"><img src="offer.webp" alt="The offer screen, headed Make your card uniquely yours" width="900" height="1940" loading=lazy></div></div><figcaption><b>Offer</b>What you get and what it costs.</figcaption></figure><figure class="land"><div class="pn"><div class="ph"><img src="up-ready.webp" alt="The upload screen with a photo placed on the card" width="900" height="1940" loading=lazy><img src="up-empty.webp" alt="" width="900" height="1940" loading=lazy></div></div><figcaption><b>Upload</b>Add a photo, then move and zoom it.</figcaption></figure><figure><div class="pn"><div class="ph"><img src="review.webp" alt="The review screen, headed Take one last look" width="900" height="1940" loading=lazy></div></div><figcaption><b>Review</b>One last look, then submit it for approval.</figcaption></figure></div></section>
+
+<section><div class="cap"><h2>What you see is what gets printed</h2><p>I wasn’t designing for a screen. I was designing for a print file. So people can move, zoom and turn the card, and that’s it. The chip and logo sit on top, so you can keep them off your pet’s face.</p></div><div class="pn win"><img src="desk-up.webp" alt="The upload screen on desktop" width="2400" height="1988" loading=lazy></div></section>
+
+<section><div class="cap"><h2>One screen for every state</h2><p>A photo can look fine on a phone and still print badly, so the screen checks before anyone waits weeks for a card.</p></div><div class="r r4 sw" tabindex="0" role="group" aria-label="States of the upload screen"><figure><div class="pn"><div class="ph"><img src="s-empty.webp" alt="Upload screen before a photo is added" width="800" height="2129" loading=lazy></div></div><figcaption><b>Empty</b>The standard card, grayed out, shows what they’d get otherwise.</figcaption></figure><figure><div class="pn"><div class="ph"><img src="s-drag.webp" alt="Upload screen with a Drag to move hint" width="800" height="2527" loading=lazy></div></div><figcaption><b>Photo added</b>A hint shows that the photo can be moved.</figcaption></figure><figure><div class="pn"><div class="ph"><img src="s-warn.webp" alt="Upload screen warning that the photo will be pixelated, with Save photo disabled" width="800" height="2731" loading=lazy></div></div><figcaption><b>Error: zoomed too far</b>It says what will happen and how to fix it. Save turns off.</figcaption></figure><figure><div class="pn"><div class="ph"><img src="s-ready.webp" alt="Upload screen ready to save" width="800" height="2749" loading=lazy></div></div><figcaption><b>Ready</b>Save turns back on, with a note about when you’re charged.</figcaption></figure></div></section>
+
+<section><div class="cap"><h2>When I disagree, I map it</h2><p>The first plan required a photo right after card approval. But you just got approved for a credit card. That isn’t the moment to pick the best photo of your dog. I mapped both flows side by side, and the optional one won.</p></div><div class="two"><div class="pn a"><div class="ph"><img src="later.webp" alt="The decide later screen, headed You have 24 hours to upload your photo" width="900" height="1400" loading=lazy></div></div><div class="maps"><figure><div class="mp"><img src="flow-1.webp" alt="Flow map with many branches, where a pet photo is required" width="3600" height="1090" loading=lazy></div><figcaption>First map</figcaption></figure><figure><div class="mp"><img src="flow-2.webp" alt="Simpler flow map with one main path and a loop for adding the photo later" width="3600" height="880" loading=lazy></div><figcaption>Final map: one path, and a way to finish later</figcaption></figure></div></div></section>
+
+<section><div class="cap"><h2>No charge until the photo is approved</h2><p>If a photo gets turned down, there’s nothing to refund. The last screen says you haven’t been charged, and when you will be.</p></div><div class="pn win"><img src="desk-done.webp" alt="The confirmation screen on desktop, showing the photo pending review and the total due upon approval" width="2400" height="1722" loading=lazy></div></section>
+
+<section><div class="res"><h2>We expected 18 to 20% to buy. <mark>5.2% did.</mark></h2><div><p>The target came from an early test where 19% of people clicked the offer. Clicking turned out to be a lot easier than buying.</p></div></div></section>
+
+<section><div class="cap"><h2>I’d start with the people who’d already made a card</h2><p>Most people never got past the offer. That’s the bigger loss, but some of them just don’t want a custom card. Someone who has placed a photo and saved it does.</p></div><ul class="fn"><li>Saw the offer<i style="--v:100%">100%</i></li><li>Said yes to it<i style="--v:11.9%">12%</i></li><li>Saved a design<i style="--v:8.9%">9%</i></li><li class="gap">39% of them stopped here, before checking out</li><li>Submitted it<i style="--v:5.5%">5.5%</i></li><li>Bought it<i style="--v:5.2%">5.2%</i></li></ul><div class="res" style="margin-top:clamp(40px,5vw,80px)"><h2>It’s the quicker fix, not the whole fix</h2><div><p>If every one of them had finished, about 8% would have bought. That’s well short of 18%, so the offer itself has to work harder too.</p></div></div></section>
+
+<section><div class="nx"><h2>What I’d test next</h2><ul><li><b>For people who save and leave:</b> email them a picture of the card they made, with one button to finish it.</li><li><b>Before they start designing:</b> say that nothing is charged until the photo is approved.</li><li><b>For the offer:</b> put the standard card and your card side by side, so the choice is easy to see.</li><li><b>Also for the offer:</b> show that you get a new photo and card every year.</li></ul></div></section>
+</div></main>
+<div><a class="next" href="/claims"><span>Next project</span><b>We file the claim for you</b></a></div>
+<footer>
+  <p><a href="/#work">All work</a></p>
+  <p class="links"><a href="mailto:lrgrant315@gmail.com">lrgrant315@gmail.com</a><a href="lara-grant-resume.pdf">Résumé</a><a href="https://www.linkedin.com/in/lara-grant/">LinkedIn</a></p>
+</footer>
+</div>
+<span class="sr" role="status"></span>
+<script src="site.js"></script>
+</body></html>
