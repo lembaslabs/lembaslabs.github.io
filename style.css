@@ -80,3 +80,4 @@ h1,h2,.intro p{font-family:Averia,Georgia,serif}
 .nv{background-size:0 68%}a:focus-visible>.nv{background-size:100% 68%}@media(hover:hover){a:hover>.nv{background-size:100% 68%}}
 .bio{max-width:29em}
 @media(max-width:700px){.intro p{font-family:inherit}}
+@media(min-width:701px){.intro .ln{display:block}}
